@@ -5,7 +5,12 @@
 }
 body {
     font-family: Arial, snas-serif;
-
+    body {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+    overflow:hidden;
+}
+ 
 }
 nav {
     background-color:#333;
@@ -109,14 +114,16 @@ button:hover{
     box-shadow: 0 2px 8px rgba(0,0,0,1);
     transition:0.3s;
 
-    
-
 }
+.skills h2 {
+    font-size:36px;
+}
+
 .skill-card:hover{
     transform:translate(-10px);
 }
 .skill-card h3{
-    color:#333
+    color:#333;
 }
 .skills-container{
     display:flex;
@@ -213,4 +220,30 @@ footer {
     color: white;
     text-align: center;
     padding: 20px;
+}
+.dark{
+    background-color: black;
+    color:white;
+}
+#darkBtn {
+    position: fixed;
+    top: 20px;
+    right: 10px;
+
+    padding: 10px 20px;
+    background-color: #333;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    cursor: pointer;
+    z-index: 1000;
+    margin-top:50px;
+    width: 1;
+    font-size:7px;
+}
+
+#darkBtn:hover {
+    background-color: #555;
 }
